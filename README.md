@@ -163,3 +163,4 @@ The test suite covers:
 ## Notes
 
 The parser intentionally avoids hardcoded row numbers and fixed column indexes so it can better handle layout differences across spreadsheets.
+The README doc is written with the help of AI.
